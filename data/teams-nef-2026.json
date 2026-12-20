@@ -1,0 +1,734 @@
+{
+  "100": {
+    "name": "HSE: BasketBobr (Mikhnenko, Stepanov, Vasilyev)",
+    "hall": 1
+  },
+  "101": {
+    "name": "KRSU: 67 (Beliaev, Dzhamalov, Filippov)",
+    "hall": 1
+  },
+  "102": {
+    "name": "SPb SU of Economics: Lada Granta (Abasbekov, Kalinkin, Rtischev)",
+    "hall": 1
+  },
+  "103": {
+    "name": "MIPT: Colasaurus (Chasovskikh, Ozhegov, Zolotarev)",
+    "hall": 1
+  },
+  "104": {
+    "name": "Yaroslavl SU: 6 #include<udacha$$$> (Kazakova, Velichko, Vorotyagin)",
+    "hall": 1
+  },
+  "110": {
+    "name": "HSE: labubu with matcha (Agafonov, Larichev, Ustimenko)",
+    "hall": 1
+  },
+  "111": {
+    "name": "Saratov State U: The Vices (Kirnosov, Potapkina, Rodin)",
+    "hall": 1
+  },
+  "112": {
+    "name": "SPb ITMO: Sign Extended Xor (Dobrynin, Ralnikov, Ternopol)",
+    "hall": 1
+  },
+  "113": {
+    "name": "Synergy University: Sussy Muffin (Andrianov, Lepeshov, Shulyatev)",
+    "hall": 1
+  },
+  "114": {
+    "name": "Vologda SU: 1 (Kovalev, Serebryakov, Velichayshiy)",
+    "hall": 1
+  },
+  "115": {
+    "name": "HSE: value discuss (Alexeev, Skvortsov, Zvezdin)",
+    "hall": 1
+  },
+  "116": {
+    "name": "Innopolis University: no concern (Khodykin, Prints, Valiullin)",
+    "hall": 1
+  },
+  "117": {
+    "name": "St. Petersburg SU: Intrusive Thought Machine (Dudkin, Frantsuzov, Smirnov)",
+    "hall": 1
+  },
+  "118": {
+    "name": "HSE: Og kustiki absolute prime (Dyakonov, Kustov, Makarov)",
+    "hall": 1
+  },
+  "119": {
+    "name": "Yaroslavl SU: 1 mmm (Chirkov, Rakushin, Vorobyov)",
+    "hall": 1
+  },
+  "120": {
+    "name": "MIPT: Ctrl+XD (Kostylev, Pervutinskiy, Ragulin)",
+    "hall": 1
+  },
+  "121": {
+    "name": "NNSU: Muzhiki na Kryshe (Polozov, Smirnov, Sukharev)",
+    "hall": 1
+  },
+  "122": {
+    "name": "SUAI: burmalda (Baukov, Koshechkin, Petrashin)",
+    "hall": 1
+  },
+  "123": {
+    "name": "HSE: Philosophical life (Evgeniev, Karimov, Rodionov)",
+    "hall": 1
+  },
+  "124": {
+    "name": "NArFU: 2 Sobaka utonula (Gozhev, Saukov, Tkach)",
+    "hall": 1
+  },
+  "125": {
+    "name": "MIPT: On pashet, ya krasivaya (Mukhanov, Murzina, Zhiganov)",
+    "hall": 1
+  },
+  "126": {
+    "name": "Kazan FU: Karaoke shaitan (Fomin, Snetkov, Vinogradov)",
+    "hall": 1
+  },
+  "127": {
+    "name": "BSTU: VoenmehIsTheBest (Groshev, Shavaliev, Somov)",
+    "hall": 1
+  },
+  "200": {
+    "name": "SPb HSE: SK Legacy (Kazantsev, Loginov, Yukachev)",
+    "hall": 2
+  },
+  "201": {
+    "name": "AFSO: 1 (Marenkov, Ostrikov, Sereda)",
+    "hall": 2
+  },
+  "202": {
+    "name": "MIPT: Antihype Behavior (Nazyrov, Shakin, Vereshchagin)",
+    "hall": 2
+  },
+  "203": {
+    "name": "Ural FU: K&B++ (Dmitriev, Imaev, Malin)",
+    "hall": 2
+  },
+  "204": {
+    "name": "Innopolis University: AC on ACcident (Bortsov, Gatiatullin, Usmanov)",
+    "hall": 2
+  },
+  "210": {
+    "name": "SPb ITMO: gonna buy nightstand 20×20×50 cm (Andreev, Scheglov, Shteinberg)",
+    "hall": 2
+  },
+  "211": {
+    "name": "Yaroslavl SU: 8 House_of_Wisdom (Guschin, Kitkova, Yakimov)",
+    "hall": 2
+  },
+  "212": {
+    "name": "MIPT: Durov (Klimenko, Pavlikov, Zaitsev)",
+    "hall": 2
+  },
+  "213": {
+    "name": "South Ural SU: attention is all you need (Alekseev, Liaskovskii, Manaev)",
+    "hall": 2
+  },
+  "214": {
+    "name": "NNSU: The Trickster (Podyachih, Sadikov, Tremzin)",
+    "hall": 2
+  },
+  "215": {
+    "name": "St. Petersburg SU: Log'N'Roll (Khisamutdinov, Mishukov, Savinov)",
+    "hall": 2
+  },
+  "216": {
+    "name": "RSATU: rsatu 1 (Bogdanov, Musinsky, Smirnov)",
+    "hall": 2
+  },
+  "217": {
+    "name": "MIPT: discord.ru (Borodikhin, Orlov, Yashkin)",
+    "hall": 2
+  },
+  "218": {
+    "name": "Ufa SPTU: 5000$ on gas (Gusev, Orlov, Serakov)",
+    "hall": 2
+  },
+  "219": {
+    "name": "Ulyanovsk STU: Aho-Ko$arik (Karamushko, Pokladov, Salin)",
+    "hall": 2
+  },
+  "220": {
+    "name": "Petrozavodsk SU: OOO «MOYA OBORONA» (Basalova, Gasova, Smirnov)",
+    "hall": 2
+  },
+  "221": {
+    "name": "Yaroslavl SU: 9 YaBudkaMopsov (Khomyshen, Pyrov, Toknov)",
+    "hall": 2
+  },
+  "222": {
+    "name": "MIPT: Tri Bogatirya (Devyatyarov, Turov, Volovich)",
+    "hall": 2
+  },
+  "223": {
+    "name": "Ufa SPTU: Tilted Towers (Kononov, Parkhaev, Zlotnikova)",
+    "hall": 2
+  },
+  "224": {
+    "name": "Saratov State U: ЗАВРЫ (Eremenko, Utaliev, Yanchenko)",
+    "hall": 2
+  },
+  "225": {
+    "name": "St. Petersburg SU: 2z 200 foundation inc. (Konshin, Kuznetsov, Shmurygin)",
+    "hall": 2
+  },
+  "226": {
+    "name": "CFUV: 1 (Ablyamitov, Novikov, Osmanov)",
+    "hall": 2
+  },
+  "227": {
+    "name": "CentralU: Disagree (Losev, Ravnushkin, Semenyuk)",
+    "hall": 2
+  },
+  "300": {
+    "name": "CentralU: Failed Contest Submission (Garipov, Kozlov, Minko)",
+    "hall": 3
+  },
+  "301": {
+    "name": "Saratov State U: Dubki 2026 (Afanasyev, Balandin, Mironov)",
+    "hall": 3
+  },
+  "302": {
+    "name": "SPb ITMO: pineapples (Gorbunov, Lagernoi, Lovgoniuk)",
+    "hall": 3
+  },
+  "303": {
+    "name": "MTUCI: Shift Happens (Kazantsev, Kramarsky, Zapolski)",
+    "hall": 3
+  },
+  "304": {
+    "name": "CEPU named after Fevzi Yakubov: Chill Guy Coders (Abdurahmonov, Abiltarov, Islyamov)",
+    "hall": 3
+  },
+  "310": {
+    "name": "Russian Tech U MIREA: Two Vanillas One Chocolate (Akhmadullin, Katasonov, Melikov)",
+    "hall": 3
+  },
+  "311": {
+    "name": "Nizhny Novgorod HSE: Almost Expelled (Konov, Lebedev, Melnikov)",
+    "hall": 3
+  },
+  "312": {
+    "name": "St. Petersburg SU: Cogitating... Flummoxing... Skedaddling... (Dolmatov, Saprunov, Tsoi)",
+    "hall": 3
+  },
+  "313": {
+    "name": "Moscow Polytech U: No Future (Dushenkov, Loginov, Rempel)",
+    "hall": 3
+  },
+  "314": {
+    "name": "CEPU named after Fevzi Yakubov: Algorithm (Kemalov, Kupa, Selyametov)",
+    "hall": 3
+  },
+  "315": {
+    "name": "CentralU: Peripheral Community College (Datskovskiy, Novozhilov, Pocheptsov)",
+    "hall": 3
+  },
+  "316": {
+    "name": "Kazan FU: Capybaras / Pandas (Dyudin, Liamin, Valeev)",
+    "hall": 3
+  },
+  "317": {
+    "name": "St. Petersburg SU: Basis (Khusnullin, Mikhailov, Vildanov)",
+    "hall": 3
+  },
+  "318": {
+    "name": "MISIS: Fiksiki (Maximov, Provotorin, Shalimov)",
+    "hall": 3
+  },
+  "319": {
+    "name": "Southeastern Academy of CFU: Tung_Tung_Sahur (Abduzhamilov, Bilyalov, Bliznetsov)",
+    "hall": 3
+  },
+  "320": {
+    "name": "MTUCI: merch request (Chuev, Dmitriev, Voronin)",
+    "hall": 3
+  },
+  "321": {
+    "name": "Mordovia SU: C (Eremkin, Kulikovskiy, Okunev)",
+    "hall": 3
+  },
+  "322": {
+    "name": "St. Petersburg SU: X. (Ananev, Kuznetsov, Zgonnik)",
+    "hall": 3
+  },
+  "323": {
+    "name": "Moscow SU: Nailmasters (Matskevich, Mukhlisullin, Shelomagin)",
+    "hall": 3
+  },
+  "324": {
+    "name": "Belarusian SU: 4 simply lovely (Brel, Bychyk, Shmygaliov)",
+    "hall": 3
+  },
+  "325": {
+    "name": "Moscow SU: AESC MSU (Grigorev, Paniugin, Salyakhov)",
+    "hall": 3
+  },
+  "326": {
+    "name": "Voronezh SU: A (Ashcheulov, Edryshov, Rogachev)",
+    "hall": 3
+  },
+  "327": {
+    "name": "SPb ITMO: deprecated bobry (Skobelin, Tuisov, Vasilev)",
+    "hall": 3
+  },
+  "400": {
+    "name": "SPbETU: postirony (Budkin, Lamashovsky, Migrin)",
+    "hall": 4
+  },
+  "401": {
+    "name": "Belarusian SU: 1 past the castle walls (Dzianisau, Slaneuski, Tsishchanka)",
+    "hall": 4
+  },
+  "402": {
+    "name": "Synergy University: Sugar Honey Ice Tea (Bibikov, Koop, Sheykis)",
+    "hall": 4
+  },
+  "403": {
+    "name": "Ural FU: Kot Review (Bikmukhametov, Dobshikov, Semenov)",
+    "hall": 4
+  },
+  "404": {
+    "name": "NNSU: DeepSkip (Drumov, Eroshkin, Semerikov)",
+    "hall": 4
+  },
+  "410": {
+    "name": "SPb ITMO: #include <long long> (Galimullin, Popov, Ulin)",
+    "hall": 4
+  },
+  "411": {
+    "name": "BSUIR: 3 begunki (Lukanski, Shymko, Yafremenka)",
+    "hall": 4
+  },
+  "412": {
+    "name": "Financial U: fft-hft-wtf (Enns, Glazov, Semenov)",
+    "hall": 4
+  },
+  "413": {
+    "name": "Ural FU: Beat IT (Ionov, Pologov, Raspopov)",
+    "hall": 4
+  },
+  "414": {
+    "name": "NNSU: N01 (Ermolev, Meerov, Zinchenko)",
+    "hall": 4
+  },
+  "415": {
+    "name": "SPbETU: Nurikabe (Bakin, Polevoy, Zeybel)",
+    "hall": 4
+  },
+  "416": {
+    "name": "Belarusian SU: 2 static_cast<AC> (Krasnenka, Sashko, Valiantsiuk)",
+    "hall": 4
+  },
+  "417": {
+    "name": "Moscow SU: Despicable WA2 (Grigorev, Pshenichnyi, Sevidov)",
+    "hall": 4
+  },
+  "418": {
+    "name": "Ural FU: Accepted (Kolesnichenko, Kulakov, Rozhkova)",
+    "hall": 4
+  },
+  "419": {
+    "name": "SFedU: Official representatives of PascalABC.NET (Batalshchikov, Chizhov, Trukhlov)",
+    "hall": 4
+  },
+  "420": {
+    "name": "SPb ITMO: ; DROP TABLE teams; -- Don't thank us (Kolezhuk, Razinkov, Shvarts)",
+    "hall": 4
+  },
+  "421": {
+    "name": "BSUIR: 4 ios_base::sync_with_stdio(~0); (Bachkou, Mahiliavets, Ramanouski)",
+    "hall": 4
+  },
+  "422": {
+    "name": "Skoltech: ZeroShot (Butyrin, Drozin, Katasonov)",
+    "hall": 4
+  },
+  "423": {
+    "name": "Ural FU: Tiny Bear’s little Paws (Ilaev, Kurmangaleeva, Naydin)",
+    "hall": 4
+  },
+  "424": {
+    "name": "Penza SU: F (Boiarinova, Dorofeyev, Sazonov)",
+    "hall": 4
+  },
+  "425": {
+    "name": "Petrozavodsk SU: Bifurcation top (Makarov, Petukhova, Polyanskii)",
+    "hall": 4
+  },
+  "426": {
+    "name": "Grodno SU: 1 Bl9ShK4 (Malyshka, Tsybin, Vyskvarka)",
+    "hall": 4
+  },
+  "427": {
+    "name": "Moscow SU: ne hodite na boloto po utram (Grechukha, Kmyta, Povzhik)",
+    "hall": 4
+  },
+  "500": {
+    "name": "MEPhI: Sneaky Random In The Pocket (Akhmadullin, Filonets, Petrov)",
+    "hall": 5
+  },
+  "501": {
+    "name": "Nizhny Novgorod HSE: cheesedom (Garaev, Lepa, Sibiryakov)",
+    "hall": 5
+  },
+  "502": {
+    "name": "Polytech: Black_Bears (Ivanov, Slepushkin, Titarenko)",
+    "hall": 5
+  },
+  "503": {
+    "name": "BMSTU: Collatz za logloglogn (Blinov, Butacu, Shepelev)",
+    "hall": 5
+  },
+  "504": {
+    "name": "BSUIR: 2 ëksel moksiki (Babchanok, Hnidzin, Stasevich)",
+    "hall": 5
+  },
+  "510": {
+    "name": "MISIS: Off by 67 (Khamraev, Makurov, Serebraynnikov)",
+    "hall": 5
+  },
+  "511": {
+    "name": "Ulyanovsk STU: Amplitude (Kozyrev, Kuvshinov, Medvedkov)",
+    "hall": 5
+  },
+  "512": {
+    "name": "SPb HSE: SHAVERMA I KAPLYA (Grebenkin, Konobeitsev, Vinogradov)",
+    "hall": 5
+  },
+  "513": {
+    "name": "MAI: 7 (Eliseev, Manoshin, Mutagirov)",
+    "hall": 5
+  },
+  "514": {
+    "name": "BSUIR: 1 Krambambulya (Areshchanka, Lozhachnik, Safonau)",
+    "hall": 5
+  },
+  "515": {
+    "name": "MEPhI: anything (Dordzheev, Glukhov, Veldyaskin)",
+    "hall": 5
+  },
+  "516": {
+    "name": "KubanSU: chicky-bricky (Dvornikov, Gref, Kovyazin)",
+    "hall": 5
+  },
+  "517": {
+    "name": "MSA: 1 (Gerasimenko, Shkel, Zimin)",
+    "hall": 5
+  },
+  "518": {
+    "name": "MPSU: Pedagogical flagship (Danilov, Tarkhov, Zadushevsky)",
+    "hall": 5
+  },
+  "519": {
+    "name": "Grodno SU: 2 SaaSB2BAIStartUp (Pialeika, Rusinovich, Sinkevich)",
+    "hall": 5
+  },
+  "520": {
+    "name": "MEPhI: GREKOVA, PRIVET OT DETEI MEPHI (Botvinov, Tikhonov, Tunyov)",
+    "hall": 5
+  },
+  "521": {
+    "name": "Singularity Hub: Singularity 1 (Fadeev, Nekrasova, Pavlov)",
+    "hall": 5
+  },
+  "522": {
+    "name": "SPbETU: SevenThree (Gladunov, Sagutdinov, Tolokontsev)",
+    "hall": 5
+  },
+  "523": {
+    "name": "MISIS: NoName (Ananyev, Brechkin, Dorzhiev)",
+    "hall": 5
+  },
+  "524": {
+    "name": "Belarusian SU: 6 nice HOOK team (Paulau, Saraev, Savostyanov)",
+    "hall": 5
+  },
+  "525": {
+    "name": "BMSTU: meow (Pankratov, Pashkov, Plotnikov)",
+    "hall": 5
+  },
+  "526": {
+    "name": "Lipetsk STU: 4 (Nasonov, Teplov, Vlasov)",
+    "hall": 5
+  },
+  "527": {
+    "name": "Far Eastern FU: Karasiki (Bayburin, Korolev, Rybkin)",
+    "hall": 5
+  },
+  "600": {
+    "name": "Kamchatka SU: Glafira's penguins (Kopev, Simenkov, Tatarinov)",
+    "hall": 6
+  },
+  "601": {
+    "name": "Belarusian SU: 11 Mogat’ Do Konca (Anishchuk, Liapeyeu, Nikonchuk)",
+    "hall": 6
+  },
+  "602": {
+    "name": "HSE: K U P I T b: TUBE&TURJ ARBOZ (Lubin, Matiupatenko, Vozmilov)",
+    "hall": 6
+  },
+  "603": {
+    "name": "Perm HSE: [giant] octopus[-like] (Antsiferov, Kosvincev, Kosvincev)",
+    "hall": 6
+  },
+  "604": {
+    "name": "NNGASU: Glitch house (Blinov, Gorelkin, Lesnikov)",
+    "hall": 6
+  },
+  "610": {
+    "name": "Far Eastern FU: TruZiPi (Pylyaev, Trubchaninov, Zirin)",
+    "hall": 6
+  },
+  "611": {
+    "name": "Belarusian STU: 1 (Antsipov, Klevtsevich, Perakhval)",
+    "hall": 6
+  },
+  "612": {
+    "name": "Moscow SU: NoNameIdeas (Ivanov, Karlstedt, Leushin)",
+    "hall": 6
+  },
+  "613": {
+    "name": "Kalashnikov ISTU: Skill++ (Drachev, Gogolev, Shafikov)",
+    "hall": 6
+  },
+  "614": {
+    "name": "SFedU: WAnna cry (Kaplunov, Koplik, Volchenskov)",
+    "hall": 6
+  },
+  "615": {
+    "name": "Far Eastern FU: We_Use_GPT (Belousov, Ganzha, Nesterov)",
+    "hall": 6
+  },
+  "616": {
+    "name": "Brest SU: ooosland (Klive, Kren, Levonyuk)",
+    "hall": 6
+  },
+  "617": {
+    "name": "CentralU: Naturals (Dudko, Plaksin, Vashurkin)",
+    "hall": 6
+  },
+  "618": {
+    "name": "Orenburg SU: 10000 years penalty (Batyrin, Romashkin, Tokarev)",
+    "hall": 6
+  },
+  "619": {
+    "name": "Lipetsk STU: 3 (Nemtinov, Pavlov, Saraev)",
+    "hall": 6
+  },
+  "620": {
+    "name": "Far Eastern FU: segfault (Marchenko, Pyrkov, Shelevoy)",
+    "hall": 6
+  },
+  "621": {
+    "name": "Gomel STU: 1 Collyapse (Melnikau, Radchenko, Semashev)",
+    "hall": 6
+  },
+  "622": {
+    "name": "MEPhI: Grekova.sh (Grankin, Kuryshkin, Voronin)",
+    "hall": 6
+  },
+  "623": {
+    "name": "Perm SU: ki in my house (Gorbunov, Rukhliadev, Vinokurov)",
+    "hall": 6
+  },
+  "624": {
+    "name": "SFedU (ICTIS): DSU_isn't_log* (Kostenko, Stroin, Vivchar)",
+    "hall": 6
+  },
+  "625": {
+    "name": "Far Eastern FU: Gitopullo Commito Merge Conflicto (Bozhedomov, Dereza, Skazkin)",
+    "hall": 6
+  },
+  "626": {
+    "name": "BNTU: Skill Issue (Danchenko, Ivanov, Loban)",
+    "hall": 6
+  },
+  "627": {
+    "name": "MAI: 9 (Burobin, Khashimov, Merkulov)",
+    "hall": 6
+  },
+  "700": {
+    "name": "MTUCI: Low Acceptance Rate Perfomance (Khaev, Makhmutov, Sitdikov)",
+    "hall": 7
+  },
+  "701": {
+    "name": "Togliatti SU: TSU Team (Kobetz, Litvinov, Skachkov)",
+    "hall": 7
+  },
+  "702": {
+    "name": "Kamchatka SU: The Arctic Four Penguins of Sunny Madagascar (Sagaryarov, Stuk, Stukova)",
+    "hall": 7
+  },
+  "703": {
+    "name": "Russian Tech U MIREA: This name already exists (Chikunov, Nevsky, Nikolaev)",
+    "hall": 7
+  },
+  "704": {
+    "name": "ISPU: 1 Hedgehog company (Dyakonov, Kulikov, Skripov)",
+    "hall": 7
+  },
+  "710": {
+    "name": "BMSTU: SS Team (Konev, Kravchenko, Ressler)",
+    "hall": 7
+  },
+  "711": {
+    "name": "NSTU: Runtime Terror (Shashaev, Smirnov, Vyzulin)",
+    "hall": 7
+  },
+  "712": {
+    "name": "KNASTU: Decode (Borzunov, Demyanov, Vasilenko)",
+    "hall": 7
+  },
+  "713": {
+    "name": "MAI: 3 (Chesnov, Glushin, Tkachenko)",
+    "hall": 7
+  },
+  "714": {
+    "name": "TulaSU: 3 O(Tetration n) (Dulov, Sleptsova, Zagidullin)",
+    "hall": 7
+  },
+  "715": {
+    "name": "Perm HSE: ENA (Basova, Garifullin, Pochebut)",
+    "hall": 7
+  },
+  "716": {
+    "name": "Saratov State U: WAgain (Bragin, Martyanov, Slepov)",
+    "hall": 7
+  },
+  "717": {
+    "name": "NovSU: Angry birds (Maslakov, Nazdruhin, Voevodko)",
+    "hall": 7
+  },
+  "718": {
+    "name": "OrelSU: 1 (Chernikov, Kolchev, Rozhkov)",
+    "hall": 7
+  },
+  "719": {
+    "name": "NArFU: 1 PCMF (Andreev, Pyhov, Voronin)",
+    "hall": 7
+  },
+  "720": {
+    "name": "Belarusian SU: 3 Team spilis (Fadeev, Manastyrski, Zaitsau)",
+    "hall": 7
+  },
+  "721": {
+    "name": "TamSU: 1 TeamSpivom (Atepalikhin, Dyrdin, Kulaev)",
+    "hall": 7
+  },
+  "722": {
+    "name": "SPb SUT: zxcFishburger (Dal, Didenko, Zakharov)",
+    "hall": 7
+  },
+  "723": {
+    "name": "Nizhny Novgorod HSE: TODO (Abdulkhakov, Rossokhin, Videnkin)",
+    "hall": 7
+  },
+  "724": {
+    "name": "BSUIR: 8 std::out_of_range (Lobach, Melnikov, Viarenich)",
+    "hall": 7
+  },
+  "725": {
+    "name": "South Ural SU: Digital Warlocks (Manilkin, Olyanishin, Sarapultsev)",
+    "hall": 7
+  },
+  "726": {
+    "name": "TamSU: 3 Customers (Deyna, Khramtsov, Sysoev)",
+    "hall": 7
+  },
+  "727": {
+    "name": "Pushkin Leningrad SU: 1 (Koshkin, Shakin, Volodin)",
+    "hall": 7
+  },
+  "800": {
+    "name": "Petrozavodsk SU: Team line (Osipov, Savolainen, Trohpiev)",
+    "hall": 8
+  },
+  "801": {
+    "name": "Belarusian SU: 8 It's all decided. Accept it and relax! (Monarhovich, Petrovich, Trus)",
+    "hall": 8
+  },
+  "802": {
+    "name": "Perm SU: cool downs (Bardzak, Grishkov, Guba)",
+    "hall": 8
+  },
+  "803": {
+    "name": "Kalashnikov ISTU: The Witchers (Babaev, Kutyavin, Yunusov)",
+    "hall": 8
+  },
+  "804": {
+    "name": "INRTU: Calleaks (Burkalov, Demonov, Katalkin)",
+    "hall": 8
+  },
+  "810": {
+    "name": "BSTU: Nazvanie2.0 (Burov, Firsova, Masalov)",
+    "hall": 8
+  },
+  "811": {
+    "name": "Grodno SU: 4 Astroida (Alfiarovich, Dzemyanovich, Pupkevich)",
+    "hall": 8
+  },
+  "812": {
+    "name": "Kalashnikov ISTU: KryTbIE_KoTbI_2 (Ardashev, Ermachev, Morozov)",
+    "hall": 8
+  },
+  "813": {
+    "name": "Perm NRPU: RisAblePeople (Bastrakov, Ekgauz, Shabalin)",
+    "hall": 8
+  },
+  "814": {
+    "name": "MEPhI: kaku shirami (Grekova, Shevchenko, Sokolnikov)",
+    "hall": 8
+  },
+  "815": {
+    "name": "St. Petersburg AU: au.tism (Forsh, Kharisova, Lysenko)",
+    "hall": 8
+  },
+  "816": {
+    "name": "BrSTU: Urbanisty (Demeshko, Lubovitsky, Stepanyuk)",
+    "hall": 8
+  },
+  "817": {
+    "name": "Saratov State U: bowling parrots (Anofrikova, Druzhkin, Sarafannikov)",
+    "hall": 8
+  },
+  "818": {
+    "name": "Ufa SPTU: Karam Baby (Ledenev, Nikuradze, Suleimanov)",
+    "hall": 8
+  },
+  "819": {
+    "name": "Moscow SU: KGB (Beylezon, Golubov, Kravchenko)",
+    "hall": 8
+  },
+  "820": {
+    "name": "Ural FU: KissBot (Kuchin, Lagunov, Rybin)",
+    "hall": 8
+  },
+  "821": {
+    "name": "VSU: Penalty kings (Oreh, Pazniak, Tsiunis)",
+    "hall": 8
+  },
+  "822": {
+    "name": "Tyumen SU: Conjugated (Alikbarov, Spirin, Tregubov)",
+    "hall": 8
+  },
+  "823": {
+    "name": "Ural FU: keks feks peks (Safronov, Sobolev, Vertiprakhov)",
+    "hall": 8
+  },
+  "824": {
+    "name": "HSE: idk (MacNeil, Martynov, Piskarev)",
+    "hall": 8
+  },
+  "825": {
+    "name": "BNTU: Pillar men (Naumau, Siarou, Zheleznyakov)",
+    "hall": 8
+  },
+  "826": {
+    "name": "NSTU: Return 52 (Evstratov, Kolobkov, Lamov)",
+    "hall": 8
+  }
+}

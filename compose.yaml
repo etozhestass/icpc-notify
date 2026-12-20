@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    init: true
+    command: ["python", "-u", "bot.py", "--config", "/app/config.toml"]
+    environment:
+      BOT_TOKEN: ${BOT_TOKEN:?Set BOT_TOKEN}
+      CDS_COLOR_TOKEN: ${CDS_COLOR_TOKEN:-}
+    volumes:
+      - ./config.toml:/app/config.toml:ro
+      - ./state:/app/state
+      - ./data:/app/data:ro

@@ -1,0 +1,55 @@
+# Все относительные пути считаются от каталога этого TOML.
+[source]
+kind = "pcms"
+# Архив финала NERC для --check. Для уведомлений указать XML живого контеста.
+# При передаче ссылки .html бот автоматически заменяет расширение на .xml.
+url = "https://neerc.ifmo.ru/archive/2025/standings.xml"
+timeout = 10
+# contest_name = "Название контеста" # Если один XML содержит несколько contest.
+# expected_problem_ids = ["A", "B", "C"] # Полный набор букв основного тура в PCMS.
+
+# Для ICPC Contest API вместо двух строк выше:
+# kind = "icpc-api"
+# url = "https://example.org/api/contests/CONTEST_ID"
+# event_feed_url = "https://example.org/api/contests/CONTEST_ID/event-feed"
+# bearer_token_env = "ICPC_API_TOKEN"  # Только если организатор выдал API token.
+
+[monitor]
+poll_interval = 1.0
+heartbeat_interval = 60 # INFO о работе процесса раз в минуту, независимо от новых FTS.
+event_min_interval = 0.25
+notify_existing = false # Первый снимок — точка отсчёта, старые решения не рассылаются.
+state_db = "state/xml-state.sqlite3"
+# team_regex = "HSE|ITMO" # Фильтр названий команд; без него все команды.
+
+[teams]
+file = "data/teams-nwrrc-2026.json"
+# pcms_number_prefixes = ["contest.main.spb"] # Если PCMS ID состоит из префикса и номера стола.
+
+[rooms]
+enabled = false
+# При enabled = true файл обязателен и проверяется до запуска мониторинга.
+file = "data/rooms.json"
+
+[colors]
+enabled = false
+publish_to_cds = false # Для записи цветов в CDS включите палитру и задайте CDS_COLOR_TOKEN.
+# При enabled = true файл обязателен. Назначения сохраняются в state_db.
+file = "data/colors.json"
+
+# Раскомментируйте таблицу и укажите свои буквы задач и HEX.
+# [colors.fixed]
+# D = "#1E00FE"
+# F = "#8A4F12"
+
+[notifications]
+# Пустой список убирает строку с тегами целиком. Отдельного флага нет.
+tags = []
+# tags = ["@username1", "@username2"]
+
+[telegram]
+token_env = "BOT_TOKEN"
+chat_id = "-1001234567890" # ID вашей группы; для личного чата числовой ID пользователя.
+extra_chat_ids = [] # Дополнительные чаты для тех же уведомлений.
+# message_thread_id = 123 # ID темы в группе-форуме, если нужен.
+min_send_interval = 3.1 # Ограничение группы 20 сообщений/мин. Несколько событий объединяются.

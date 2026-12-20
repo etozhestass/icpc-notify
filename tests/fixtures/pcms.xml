@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<standings>
+  <contest name="Fixture contest" time="16798000" length="18000000" status="running" frozen="no" start-time-millis="1000">
+    <challenge><problem alias="A" name="Alpha"/><problem alias="B" name="Beta"/></challenge>
+    <session id="hse" alias="hse" party="ВШЭ: A &amp; B" solved="2" penalty="44" first="1">
+      <problem id="A" alias="A" accepted="1" attempts="1" penalty="1" time="60000">
+        <run accepted="yes" outcome="accepted" run-id="hse.A.1" time="60000"/>
+      </problem>
+      <problem id="B" alias="B" accepted="1" attempts="3" penalty="43" time="180000">
+        <run accepted="no" outcome="compilation-error" run-id="hse.B.1" time="1000"/>
+        <run accepted="no" outcome="wrong-answer" run-id="hse.B.2" time="2000"/>
+        <run accepted="no" outcome="wrong-answer" run-id="hse.B.3" time="3000"/>
+        <run accepted="yes" outcome="accepted" run-id="hse.B.4" time="180000"/>
+      </problem>
+    </session>
+    <session id="beta" alias="beta" party="Beta team" solved="1" penalty="2">
+      <problem id="A" alias="A" accepted="0" attempts="0" penalty="0" time="0"/>
+      <problem id="B" alias="B" accepted="1" attempts="1" penalty="2" time="120000">
+        <run accepted="yes" outcome="accepted" run-id="beta.B.1" time="120000"/>
+      </problem>
+    </session>
+    <session id="itmo" alias="itmo" party="ITMO" solved="1" penalty="0">
+      <problem id="A" alias="A" accepted="1" attempts="1" penalty="0" time="30000">
+        <run accepted="yes" outcome="accepted" run-id="itmo.A.1" time="30000"/>
+      </problem>
+      <problem id="B" alias="B" accepted="0" attempts="1" penalty="0" time="120000">
+        <run accepted="no" outcome="undefined" run-id="itmo.B.1" time="120000"/>
+      </problem>
+    </session>
+  </contest>
+</standings>

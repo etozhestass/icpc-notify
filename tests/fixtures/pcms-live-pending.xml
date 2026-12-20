@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<standings>
+  <contest name="ICPC 2026–2027, Northwestern Russia Regional Contest. Practice Session" time="861043" start-time="2026-11-14T08:00:57.646" start-time-millis="1794643257646" length="2400000" status="running" frozen="no" freeze-time="PT40M" freeze-millis="2400000">
+    <challenge>
+      <problem alias="V" name="Multi Sum of Two" />
+      <problem alias="W" name="Sum of Squares" />
+      <problem alias="X" name="Global Sum" />
+      <problem alias="Y" name="Interactive Sum" />
+      <problem alias="Z" name="Guess the Number Blindfolded" />
+    </challenge>
+    <session party="SPb ITMO: Sign Extended Xor (Dobrynin, Ralnikov, Ternopol)" id="qf.2026.spb.prev.spb318" alias="spb318" penalty="27" solved="5" time="749115">
+      <problem alias="V" time="187008" accepted="1" attempts="1" id="qf.2026.prev.aplusb-mt" penalty="3">
+        <run accepted="yes" time="187008" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb318.V.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="W" time="210778" accepted="1" attempts="1" id="qf.2026.prev.sumsqr-qf" penalty="3">
+        <run accepted="yes" time="210778" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb318.W.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="X" time="259851" accepted="1" attempts="1" id="qf.2026.prev.sumall" penalty="4">
+        <run accepted="yes" time="259851" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb318.X.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="Y" time="304371" accepted="1" attempts="1" id="qf.2026.prev.sumi-copy" penalty="5">
+        <run accepted="yes" time="304371" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb318.Y.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="Z" time="749115" accepted="1" attempts="1" id="qf.2026.prev.double-search-icpc" penalty="12">
+        <run accepted="yes" time="749115" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb318.Z.1" outcome="accepted" score="0" />
+      </problem>
+    </session>
+    <session party="BSTU: B3ST_M1NDS (Svistunov, Yusufov, Smorodkin)" id="qf.2026.spb.prev.spb408" alias="spb408" penalty="16" solved="3" time="592581">
+      <problem alias="V" time="265947" accepted="1" attempts="1" id="qf.2026.prev.aplusb-mt" penalty="4">
+        <run accepted="yes" time="265947" language-id="python3" run-id="qf.2026.spb.prev.spb408.V.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="W" time="189365" accepted="1" attempts="1" id="qf.2026.prev.sumsqr-qf" penalty="3">
+        <run accepted="yes" time="189365" language-id="python3" run-id="qf.2026.spb.prev.spb408.W.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="X" time="592581" accepted="1" attempts="1" id="qf.2026.prev.sumall" penalty="9">
+        <run accepted="yes" time="592581" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb408.X.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="Y" time="0" accepted="0" attempts="1" id="qf.2026.prev.sumi-copy" penalty="0">
+        <run accepted="no" time="773299" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb408.Y.1" outcome="idleness-limit-exceeded" score="0" />
+      </problem>
+      <problem alias="Z" time="0" accepted="0" attempts="0" id="qf.2026.prev.double-search-icpc" penalty="0" />
+    </session>
+    <session party="SPb ITMO: VoloG**da (Tsimbalist, Andrianov, Kolyev)" id="qf.2026.spb.prev.spb520" alias="spb520" penalty="29" solved="3" time="822375">
+      <problem alias="V" time="296933" accepted="1" attempts="1" id="qf.2026.prev.aplusb-mt" penalty="4">
+        <run accepted="yes" time="296933" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb520.V.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="W" time="732725" accepted="1" attempts="1" id="qf.2026.prev.sumsqr-qf" penalty="12">
+        <run accepted="yes" time="732725" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb520.W.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="X" time="822375" accepted="1" attempts="1" id="qf.2026.prev.sumall" penalty="13">
+        <run accepted="yes" time="822375" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb520.X.1" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="Y" time="0" accepted="2" attempts="1" id="qf.2026.prev.sumi-copy" penalty="0">
+        <run accepted="undefined" time="852212" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb520.Y.1" outcome="undefined" score="0" />
+      </problem>
+      <problem alias="Z" time="0" accepted="0" attempts="0" id="qf.2026.prev.double-search-icpc" penalty="0" />
+    </session>
+    <session party="Petrozavodsk SU: OOO «MOYA OBORONA» (Gasova, Smirnov, Basalova)" id="qf.2026.spb.prev.spb501" alias="spb501" penalty="9" solved="1" time="575145">
+      <problem alias="V" time="0" accepted="0" attempts="0" id="qf.2026.prev.aplusb-mt" penalty="0" />
+      <problem alias="W" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumsqr-qf" penalty="0" />
+      <problem alias="X" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumall" penalty="0" />
+      <problem alias="Y" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumi-copy" penalty="0" />
+      <problem alias="Z" time="575145" accepted="1" attempts="1" id="qf.2026.prev.double-search-icpc" penalty="9">
+        <run accepted="yes" time="575145" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb501.Z.1" outcome="accepted" score="0" />
+      </problem>
+    </session>
+    <session party="SPb ITMO: Andrew 116501 (Tikhonov, Strumentov, Prigara)" id="qf.2026.spb.prev.spb410" alias="spb410" penalty="25" solved="1" time="302449">
+      <problem alias="V" time="0" accepted="0" attempts="0" id="qf.2026.prev.aplusb-mt" penalty="0" />
+      <problem alias="W" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumsqr-qf" penalty="0" />
+      <problem alias="X" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumall" penalty="0" />
+      <problem alias="Y" time="302449" accepted="1" attempts="2" id="qf.2026.prev.sumi-copy" penalty="25">
+        <run accepted="no" time="282643" language-id="pypy3" run-id="qf.2026.spb.prev.spb410.Y.1" outcome="wrong-answer" score="0" />
+        <run accepted="yes" time="302449" language-id="pypy3" run-id="qf.2026.spb.prev.spb410.Y.2" outcome="accepted" score="0" />
+      </problem>
+      <problem alias="Z" time="0" accepted="0" attempts="0" id="qf.2026.prev.double-search-icpc" penalty="0" />
+    </session>
+    <session party="SPb HSE: Kermit the Frog (Kornev, Tikhonov, Kolesnikov)" id="qf.2026.spb.prev.spb524" alias="spb524" penalty="0" solved="0" time="0">
+      <problem alias="V" time="0" accepted="2" attempts="2" id="qf.2026.prev.aplusb-mt" penalty="0">
+        <run accepted="no" time="742317" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb524.V.1" outcome="wrong-answer" score="0" />
+        <run accepted="undefined" time="855835" language-id="cpp23.gnu" run-id="qf.2026.spb.prev.spb524.V.2" outcome="undefined" score="0" />
+      </problem>
+      <problem alias="W" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumsqr-qf" penalty="0" />
+      <problem alias="X" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumall" penalty="0" />
+      <problem alias="Y" time="0" accepted="0" attempts="0" id="qf.2026.prev.sumi-copy" penalty="0" />
+      <problem alias="Z" time="0" accepted="0" attempts="0" id="qf.2026.prev.double-search-icpc" penalty="0" />
+    </session>
+  </contest>
+</standings>
